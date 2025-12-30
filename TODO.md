@@ -4,3 +4,4 @@
 - [x] Optimize React rendering cycle to prevent re-renders
 - [x] Implement logger.test.ts
 - [x] Implement logger.ts
+- [x] Implement queueFactory.ts
