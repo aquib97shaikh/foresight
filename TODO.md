@@ -6,3 +6,4 @@
 - [x] Implement logger.ts
 - [x] Implement queueFactory.ts
 - [x] Implement queues.ts
+- [x] Implement rateLimiter.ts
