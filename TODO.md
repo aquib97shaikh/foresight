@@ -5,3 +5,4 @@
 - [x] Implement logger.test.ts
 - [x] Implement logger.ts
 - [x] Implement queueFactory.ts
+- [x] Implement queues.ts
