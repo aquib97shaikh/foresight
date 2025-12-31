@@ -10,3 +10,4 @@
 - [x] Tweak primary color palette and spacing variables
 - [x] Run linter and auto-format codebase
 - [x] Implement ExplanatoryBadge.tsx
+- [x] Update inline comments and jsdoc across utilities
