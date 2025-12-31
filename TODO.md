@@ -9,3 +9,4 @@
 - [x] Implement rateLimiter.ts
 - [x] Tweak primary color palette and spacing variables
 - [x] Run linter and auto-format codebase
+- [x] Implement ExplanatoryBadge.tsx
