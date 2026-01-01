@@ -13,3 +13,4 @@
 - [x] Update inline comments and jsdoc across utilities
 - [x] Implement SearchBar.tsx
 - [x] Implement AddCreatorModal.tsx
+- [x] Implement ScoreTimeline.tsx
