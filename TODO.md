@@ -11,3 +11,4 @@
 - [x] Run linter and auto-format codebase
 - [x] Implement ExplanatoryBadge.tsx
 - [x] Update inline comments and jsdoc across utilities
+- [x] Implement SearchBar.tsx
