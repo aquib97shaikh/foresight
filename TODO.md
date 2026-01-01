@@ -14,3 +14,4 @@
 - [x] Implement SearchBar.tsx
 - [x] Implement AddCreatorModal.tsx
 - [x] Implement ScoreTimeline.tsx
+- [x] Implement SignalCard.tsx
