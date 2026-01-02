@@ -16,3 +16,4 @@
 - [x] Implement ScoreTimeline.tsx
 - [x] Implement SignalCard.tsx
 - [x] Implement Footer.tsx
+- [x] Implement Layout.tsx
