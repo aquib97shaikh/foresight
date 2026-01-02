@@ -15,3 +15,4 @@
 - [x] Implement AddCreatorModal.tsx
 - [x] Implement ScoreTimeline.tsx
 - [x] Implement SignalCard.tsx
+- [x] Implement Footer.tsx
