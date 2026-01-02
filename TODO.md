@@ -18,3 +18,4 @@
 - [x] Implement Footer.tsx
 - [x] Implement Layout.tsx
 - [x] Implement Navbar.tsx
+- [x] Implement .env.example
