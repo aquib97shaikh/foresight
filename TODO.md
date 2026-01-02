@@ -17,3 +17,4 @@
 - [x] Implement SignalCard.tsx
 - [x] Implement Footer.tsx
 - [x] Implement Layout.tsx
+- [x] Implement Navbar.tsx
