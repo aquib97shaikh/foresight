@@ -20,3 +20,4 @@
 - [x] Implement Navbar.tsx
 - [x] Implement .env.example
 - [x] Update inline comments and jsdoc across utilities
+- [x] Improve component responsiveness and grid layouts
