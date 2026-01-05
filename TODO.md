@@ -19,3 +19,4 @@
 - [x] Implement Layout.tsx
 - [x] Implement Navbar.tsx
 - [x] Implement .env.example
+- [x] Update inline comments and jsdoc across utilities
