@@ -23,3 +23,4 @@
 - [x] Improve component responsiveness and grid layouts
 - [x] Implement index.html
 - [x] Implement postcss.config.js
+- [x] Run linter and auto-format codebase
