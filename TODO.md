@@ -24,3 +24,4 @@
 - [x] Implement index.html
 - [x] Implement postcss.config.js
 - [x] Run linter and auto-format codebase
+- [x] Implement favicon.png
