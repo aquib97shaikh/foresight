@@ -26,3 +26,4 @@
 - [x] Run linter and auto-format codebase
 - [x] Implement favicon.png
 - [x] Implement App.css
+- [x] Update dependencies and audit missing packages
