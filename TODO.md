@@ -25,3 +25,4 @@
 - [x] Implement postcss.config.js
 - [x] Run linter and auto-format codebase
 - [x] Implement favicon.png
+- [x] Implement App.css
