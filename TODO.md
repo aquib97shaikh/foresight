@@ -29,3 +29,4 @@
 - [x] Update dependencies and audit missing packages
 - [x] Tweak primary color palette and spacing variables
 - [x] Implement react.svg
+- [x] Implement index.css
