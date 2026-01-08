@@ -27,3 +27,4 @@
 - [x] Implement favicon.png
 - [x] Implement App.css
 - [x] Update dependencies and audit missing packages
+- [x] Tweak primary color palette and spacing variables
