@@ -31,3 +31,4 @@
 - [x] Implement react.svg
 - [x] Implement index.css
 - [x] Implement api.ts
+- [x] Resolve console warnings during dev build
