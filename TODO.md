@@ -33,3 +33,4 @@
 - [x] Implement api.ts
 - [x] Resolve console warnings during dev build
 - [x] Split large monolithic component into smaller reusable pieces
+- [x] Run linter and auto-format codebase
