@@ -36,3 +36,4 @@
 - [x] Run linter and auto-format codebase
 - [x] Implement main.tsx
 - [x] Implement CreatorProfile.tsx
+- [x] Correct minor typos in text layout and headers
