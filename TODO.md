@@ -39,3 +39,4 @@
 - [x] Correct minor typos in text layout and headers
 - [x] Update inline comments and jsdoc across utilities
 - [x] Implement Home.tsx
+- [x] Optimize React rendering cycle to prevent re-renders
