@@ -47,3 +47,4 @@
 - [x] Implement Search.tsx
 - [x] Resolve console warnings during dev build
 - [x] Resolve console warnings during dev build
+- [x] Improve component responsiveness and grid layouts
