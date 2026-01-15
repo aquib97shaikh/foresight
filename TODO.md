@@ -46,3 +46,4 @@
 - [x] Tweak primary color palette and spacing variables
 - [x] Implement Search.tsx
 - [x] Resolve console warnings during dev build
+- [x] Resolve console warnings during dev build
