@@ -51,3 +51,4 @@
 - [x] Implement vite-env.d.ts
 - [x] Fix layout rendering boundary issues on mobile
 - [x] Optimize React rendering cycle to prevent re-renders
+- [x] Implement tsconfig.app.json
