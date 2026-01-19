@@ -54,3 +54,4 @@
 - [x] Implement tsconfig.app.json
 - [x] Handle edge cases in string utility parsing
 - [x] Implement tsconfig.node.json
+- [x] Handle edge cases in string utility parsing
