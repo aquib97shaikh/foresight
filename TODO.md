@@ -57,3 +57,4 @@
 - [x] Handle edge cases in string utility parsing
 - [x] Implement aggregation_scoring.md
 - [x] Implement basic_setup_2.md
+- [x] Update dependencies and audit missing packages
