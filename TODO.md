@@ -60,3 +60,4 @@
 - [x] Update dependencies and audit missing packages
 - [x] Implement basic_setup.md
 - [x] Correct minor typos in text layout and headers
+- [x] Implement PRD.md
