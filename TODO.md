@@ -58,3 +58,4 @@
 - [x] Implement aggregation_scoring.md
 - [x] Implement basic_setup_2.md
 - [x] Update dependencies and audit missing packages
+- [x] Implement basic_setup.md
