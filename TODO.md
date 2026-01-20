@@ -61,3 +61,4 @@
 - [x] Implement basic_setup.md
 - [x] Correct minor typos in text layout and headers
 - [x] Implement PRD.md
+- [x] Optimize React rendering cycle to prevent re-renders
