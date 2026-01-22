@@ -67,3 +67,4 @@
 - [x] Implement debug_api.log
 - [x] Implement jest.config.js
 - [x] Fix layout rendering boundary issues on mobile
+- [x] Tweak primary color palette and spacing variables
