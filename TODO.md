@@ -69,3 +69,4 @@
 - [x] Fix layout rendering boundary issues on mobile
 - [x] Tweak primary color palette and spacing variables
 - [x] Implement database.ts
+- [x] Run linter and auto-format codebase
