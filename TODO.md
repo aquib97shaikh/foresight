@@ -70,3 +70,4 @@
 - [x] Tweak primary color palette and spacing variables
 - [x] Implement database.ts
 - [x] Run linter and auto-format codebase
+- [x] Implement debug-db.js
