@@ -72,3 +72,4 @@
 - [x] Run linter and auto-format codebase
 - [x] Implement debug-db.js
 - [x] Implement debug-db.ts
+- [x] Implement index.ts
