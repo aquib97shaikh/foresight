@@ -75,3 +75,4 @@
 - [x] Implement index.ts
 - [x] Implement Content.ts
 - [x] Implement Creator.ts
+- [x] Implement Signal.ts
