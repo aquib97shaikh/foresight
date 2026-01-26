@@ -76,3 +76,4 @@
 - [x] Implement Content.ts
 - [x] Implement Creator.ts
 - [x] Implement Signal.ts
+- [x] Handle edge cases in string utility parsing
