@@ -78,3 +78,4 @@
 - [x] Implement Signal.ts
 - [x] Handle edge cases in string utility parsing
 - [x] Tweak primary color palette and spacing variables
+- [x] Implement creators.ts
