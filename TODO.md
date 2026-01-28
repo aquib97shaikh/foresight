@@ -80,3 +80,4 @@
 - [x] Tweak primary color palette and spacing variables
 - [x] Implement creators.ts
 - [x] Implement health.ts
+- [x] Implement cleanup-errors.js
