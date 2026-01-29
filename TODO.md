@@ -83,3 +83,4 @@
 - [x] Implement cleanup-errors.js
 - [x] Implement cleanup-errors.ts
 - [x] Implement seed.ts
+- [x] Implement extractor.ts
