@@ -84,3 +84,4 @@
 - [x] Implement cleanup-errors.ts
 - [x] Implement seed.ts
 - [x] Implement extractor.ts
+- [x] Implement gemini.ts
