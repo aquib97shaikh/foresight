@@ -85,3 +85,4 @@
 - [x] Implement seed.ts
 - [x] Implement extractor.ts
 - [x] Implement gemini.ts
+- [x] Implement scoreService.ts
