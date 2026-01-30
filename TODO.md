@@ -87,3 +87,4 @@
 - [x] Implement gemini.ts
 - [x] Implement scoreService.ts
 - [x] Implement twitter.ts
+- [x] Resolve console warnings during dev build
