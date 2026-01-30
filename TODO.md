@@ -86,3 +86,4 @@
 - [x] Implement extractor.ts
 - [x] Implement gemini.ts
 - [x] Implement scoreService.ts
+- [x] Implement twitter.ts
