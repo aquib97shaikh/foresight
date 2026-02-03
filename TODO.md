@@ -90,3 +90,4 @@
 - [x] Resolve console warnings during dev build
 - [x] Implement test-scraper.ts
 - [x] Handle edge cases in string utility parsing
+- [x] Implement check-completed.js
