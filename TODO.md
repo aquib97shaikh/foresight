@@ -88,3 +88,4 @@
 - [x] Implement scoreService.ts
 - [x] Implement twitter.ts
 - [x] Resolve console warnings during dev build
+- [x] Implement test-scraper.ts
