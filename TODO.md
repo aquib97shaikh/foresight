@@ -92,3 +92,4 @@
 - [x] Handle edge cases in string utility parsing
 - [x] Implement check-completed.js
 - [x] Update dependencies and audit missing packages
+- [x] Implement check-content-fields.ts
