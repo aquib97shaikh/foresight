@@ -93,3 +93,4 @@
 - [x] Implement check-completed.js
 - [x] Update dependencies and audit missing packages
 - [x] Implement check-content-fields.ts
+- [x] Implement check-creator-status.ts
