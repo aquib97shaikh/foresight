@@ -95,3 +95,4 @@
 - [x] Implement check-content-fields.ts
 - [x] Implement check-creator-status.ts
 - [x] Implement check-data.ts
+- [x] Implement check-env.ts
