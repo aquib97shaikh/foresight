@@ -97,3 +97,4 @@
 - [x] Implement check-data.ts
 - [x] Implement check-env.ts
 - [x] Implement check-failed.js
+- [x] Implement check-final-data.ts
