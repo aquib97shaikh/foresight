@@ -96,3 +96,4 @@
 - [x] Implement check-creator-status.ts
 - [x] Implement check-data.ts
 - [x] Implement check-env.ts
+- [x] Implement check-failed.js
