@@ -101,3 +101,4 @@
 - [x] Implement check-queues.ts
 - [x] Implement debug-login.ts
 - [x] Implement list-creators.ts
+- [x] Implement list-jobs.js
