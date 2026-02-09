@@ -100,3 +100,4 @@
 - [x] Implement check-final-data.ts
 - [x] Implement check-queues.ts
 - [x] Implement debug-login.ts
+- [x] Implement list-creators.ts
