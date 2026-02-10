@@ -104,3 +104,4 @@
 - [x] Implement list-jobs.js
 - [x] Run linter and auto-format codebase
 - [x] Implement list-models.ts
+- [x] Resolve console warnings during dev build
