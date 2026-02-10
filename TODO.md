@@ -105,3 +105,4 @@
 - [x] Run linter and auto-format codebase
 - [x] Implement list-models.ts
 - [x] Resolve console warnings during dev build
+- [x] Implement list-redis-keys.js
