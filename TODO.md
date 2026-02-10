@@ -103,3 +103,4 @@
 - [x] Implement list-creators.ts
 - [x] Implement list-jobs.js
 - [x] Run linter and auto-format codebase
+- [x] Implement list-models.ts
