@@ -102,3 +102,4 @@
 - [x] Implement debug-login.ts
 - [x] Implement list-creators.ts
 - [x] Implement list-jobs.js
+- [x] Run linter and auto-format codebase
