@@ -108,3 +108,4 @@
 - [x] Implement list-redis-keys.js
 - [x] Improve component responsiveness and grid layouts
 - [x] Implement re-enqueue-creator.ts
+- [x] Resolve console warnings during dev build
