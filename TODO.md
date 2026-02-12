@@ -112,3 +112,4 @@
 - [x] Improve component responsiveness and grid layouts
 - [x] Implement re-process-signals.ts
 - [x] Implement test-aggregation-logic.ts
+- [x] Update inline comments and jsdoc across utilities
