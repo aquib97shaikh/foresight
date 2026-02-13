@@ -116,3 +116,4 @@
 - [x] Implement test-aggregation-worker.ts
 - [x] Implement test-ai-service.ts
 - [x] Implement test-bull-add.js
+- [x] Tweak primary color palette and spacing variables
