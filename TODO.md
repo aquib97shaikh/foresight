@@ -121,3 +121,4 @@
 - [x] Implement test-extractor.ts
 - [x] Implement test-key.ts
 - [x] Implement test-puppeteer.ts
+- [x] Update dependencies and audit missing packages
