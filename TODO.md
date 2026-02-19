@@ -124,3 +124,4 @@
 - [x] Update dependencies and audit missing packages
 - [x] Implement test-rate-limiter.ts
 - [x] Implement test-raw-cookies.ts
+- [x] Run linter and auto-format codebase
