@@ -126,3 +126,4 @@
 - [x] Implement test-raw-cookies.ts
 - [x] Run linter and auto-format codebase
 - [x] Implement test-score-service.ts
+- [x] Improve component responsiveness and grid layouts
