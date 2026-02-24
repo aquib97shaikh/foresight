@@ -130,3 +130,4 @@
 - [x] Implement test-signal-extraction.ts
 - [x] Implement test-signals.ts
 - [x] Implement test-twitter-direct.ts
+- [x] Fix layout rendering boundary issues on mobile
