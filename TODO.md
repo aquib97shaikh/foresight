@@ -129,3 +129,4 @@
 - [x] Improve component responsiveness and grid layouts
 - [x] Implement test-signal-extraction.ts
 - [x] Implement test-signals.ts
+- [x] Implement test-twitter-direct.ts
