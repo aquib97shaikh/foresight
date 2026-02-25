@@ -133,3 +133,4 @@
 - [x] Fix layout rendering boundary issues on mobile
 - [x] Implement test-user-gemini.ts
 - [x] Implement verify-twitter-auth.ts
+- [x] Implement aggregationWorker.ts
