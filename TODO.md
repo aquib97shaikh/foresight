@@ -136,3 +136,4 @@
 - [x] Implement aggregationWorker.ts
 - [x] Implement ingestion.ts
 - [x] Update inline comments and jsdoc across utilities
+- [x] Fix layout rendering boundary issues on mobile
