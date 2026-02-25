@@ -135,3 +135,4 @@
 - [x] Implement verify-twitter-auth.ts
 - [x] Implement aggregationWorker.ts
 - [x] Implement ingestion.ts
+- [x] Update inline comments and jsdoc across utilities
