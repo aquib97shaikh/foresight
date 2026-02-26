@@ -139,3 +139,4 @@
 - [x] Fix layout rendering boundary issues on mobile
 - [x] Run linter and auto-format codebase
 - [x] Run linter and auto-format codebase
+- [x] Split large monolithic component into smaller reusable pieces
