@@ -140,3 +140,4 @@
 - [x] Run linter and auto-format codebase
 - [x] Run linter and auto-format codebase
 - [x] Split large monolithic component into smaller reusable pieces
+- [x] Run linter and auto-format codebase
