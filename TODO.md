@@ -142,3 +142,4 @@
 - [x] Split large monolithic component into smaller reusable pieces
 - [x] Run linter and auto-format codebase
 - [x] Clean up redundant state logic in contexts
+- [x] Tweak primary color palette and spacing variables
