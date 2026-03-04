@@ -143,3 +143,4 @@
 - [x] Run linter and auto-format codebase
 - [x] Clean up redundant state logic in contexts
 - [x] Tweak primary color palette and spacing variables
+- [x] Handle edge cases in string utility parsing
