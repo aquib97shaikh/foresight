@@ -149,3 +149,4 @@
 - [x] Handle edge cases in string utility parsing
 - [x] Improve component responsiveness and grid layouts
 - [x] Handle edge cases in string utility parsing
+- [x] Update dependencies and audit missing packages
