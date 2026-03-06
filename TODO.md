@@ -151,3 +151,4 @@
 - [x] Handle edge cases in string utility parsing
 - [x] Update dependencies and audit missing packages
 - [x] Update inline comments and jsdoc across utilities
+- [x] Improve component responsiveness and grid layouts
