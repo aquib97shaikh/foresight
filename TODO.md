@@ -153,3 +153,4 @@
 - [x] Update inline comments and jsdoc across utilities
 - [x] Improve component responsiveness and grid layouts
 - [x] Split large monolithic component into smaller reusable pieces
+- [x] Correct minor typos in text layout and headers
