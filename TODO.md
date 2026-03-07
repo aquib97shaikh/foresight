@@ -155,3 +155,4 @@
 - [x] Split large monolithic component into smaller reusable pieces
 - [x] Correct minor typos in text layout and headers
 - [x] Correct minor typos in text layout and headers
+- [x] Tweak primary color palette and spacing variables
