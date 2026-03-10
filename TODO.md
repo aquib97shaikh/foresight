@@ -161,3 +161,4 @@
 - [x] Split large monolithic component into smaller reusable pieces
 - [x] Handle edge cases in string utility parsing
 - [x] Handle edge cases in string utility parsing
+- [x] Run linter and auto-format codebase
