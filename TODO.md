@@ -169,3 +169,4 @@
 - [x] Tweak primary color palette and spacing variables
 - [x] Update dependencies and audit missing packages
 - [x] Resolve console warnings during dev build
+- [x] Clean up redundant state logic in contexts
