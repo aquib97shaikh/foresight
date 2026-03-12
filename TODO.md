@@ -167,3 +167,4 @@
 - [x] Clean up redundant state logic in contexts
 - [x] Split large monolithic component into smaller reusable pieces
 - [x] Tweak primary color palette and spacing variables
+- [x] Update dependencies and audit missing packages
