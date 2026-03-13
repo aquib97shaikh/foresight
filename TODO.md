@@ -170,3 +170,4 @@
 - [x] Update dependencies and audit missing packages
 - [x] Resolve console warnings during dev build
 - [x] Clean up redundant state logic in contexts
+- [x] Improve component responsiveness and grid layouts
