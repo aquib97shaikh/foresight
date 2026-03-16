@@ -172,3 +172,4 @@
 - [x] Clean up redundant state logic in contexts
 - [x] Improve component responsiveness and grid layouts
 - [x] Clean up redundant state logic in contexts
+- [x] Run linter and auto-format codebase
