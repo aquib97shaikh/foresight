@@ -176,3 +176,4 @@
 - [x] Optimize React rendering cycle to prevent re-renders
 - [x] Correct minor typos in text layout and headers
 - [x] Correct minor typos in text layout and headers
+- [x] Tweak primary color palette and spacing variables
