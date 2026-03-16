@@ -174,3 +174,4 @@
 - [x] Clean up redundant state logic in contexts
 - [x] Run linter and auto-format codebase
 - [x] Optimize React rendering cycle to prevent re-renders
+- [x] Correct minor typos in text layout and headers
