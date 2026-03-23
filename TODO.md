@@ -183,3 +183,4 @@
 - [x] Run linter and auto-format codebase
 - [x] Resolve console warnings during dev build
 - [x] Run linter and auto-format codebase
+- [x] Correct minor typos in text layout and headers
