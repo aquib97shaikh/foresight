@@ -182,3 +182,4 @@
 - [x] Handle edge cases in string utility parsing
 - [x] Run linter and auto-format codebase
 - [x] Resolve console warnings during dev build
+- [x] Run linter and auto-format codebase
