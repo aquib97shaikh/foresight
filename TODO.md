@@ -186,3 +186,4 @@
 - [x] Correct minor typos in text layout and headers
 - [x] Run linter and auto-format codebase
 - [x] Update dependencies and audit missing packages
+- [x] Correct minor typos in text layout and headers
