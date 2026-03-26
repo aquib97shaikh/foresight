@@ -193,3 +193,4 @@
 - [x] Run linter and auto-format codebase
 - [x] Improve component responsiveness and grid layouts
 - [x] Update dependencies and audit missing packages
+- [x] Update inline comments and jsdoc across utilities
